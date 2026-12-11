@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+.env
+
+# Archivos que genera el programa al usarlo
+horario_generado.csv
+experimentos.csv
+experimentos.png
+convergencia.png
+datos_escuela.json
+condiciones_extra.json
+
+# VS Code y sistema
+.vscode/
+Thumbs.db
+.DS_Store
